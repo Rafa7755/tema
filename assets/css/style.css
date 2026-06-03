@@ -1,0 +1,15 @@
+.claro{
+    background: #fff;
+    color: #222;
+}
+ 
+.escuro{
+    background: #222;
+    color: #fff;
+}
+ 
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+ 
+}
